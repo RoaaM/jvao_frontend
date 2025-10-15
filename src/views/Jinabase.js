@@ -8,7 +8,10 @@ import * as XLSX from 'xlsx';
 
 export default function Jinabase() {
   const [xColumn, setXColumn] = useState('');
-  const [yColumn, setYColumn] = useState('')
+  const [xColumn2, setXColumn2] = useState('');
+  const [yColumn, setYColumn] = useState('');
+  const [yColumn2, setYColumn2] = useState('');
+  const [solarAbundances, setSolarAbundances] = useState('');
   const [view, setView] = useState(''); // 'plot' or 'table'
 
   const [plot, setPlot] = useState('');
@@ -94,7 +97,7 @@ export default function Jinabase() {
                 <div className="inline-selects">
                   <Select onSelectChange={(value) => {setXColumn(value)}} labelText={'X-axis'} list={elements} />
                   <span className="slash"> / </span>
-                  <Select list={two_element} />
+                  <Select onSelectChange={(value) => {setXColumn2(value)}} list={two_element} />
                   <span className="axis-fields">
                     <span>From: </span>
                     <input className="input-style" type="text" /> 
@@ -105,7 +108,7 @@ export default function Jinabase() {
                 <div className="inline-selects">
                   <Select onSelectChange={(value) => {setYColumn(value)}} labelText={'Y-axis'} list={elements} />
                   <span className="slash"> / </span>
-                  <Select list={two_element} />
+                  <Select onSelectChange={(value) => {setYColumn2(value)}} list={two_element} />
                   <span className="axis-fields">
                     <span>From: </span>
                     <input className="input-style" type="text" /> 
@@ -118,7 +121,7 @@ export default function Jinabase() {
                 <Button label="Useful information" /> 
                 <div className="text-and-button"> 
                   <span className="txt-btn">Solar abundances</span>
-                  <Select width={'200px'} list={abundances} />
+                  <Select onSelectChange={(value) => {setSolarAbundances(value)}} width={'200px'} list={abundances} />
                 </div>
               </div>
             </div>

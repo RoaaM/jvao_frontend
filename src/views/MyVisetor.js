@@ -13,8 +13,15 @@ const MyVisitors = () => {
           rel="noopener noreferrer"
         >
           <img 
-            style={{width:"100%", height:400}} 
-            src="https://mapmyvisitors.com/map.png?d=rPw8wpvRGQtiwnoEEHgWID7jtYvcrZpQgcSyv2zEnuA&cl=ffffff"
+            style={{
+              width: "100%", 
+              height: "auto",
+              maxHeight: "400px",
+              objectFit: "contain",
+              imageRendering: "high-quality",
+              imageRendering: "-webkit-optimize-contrast"
+            }} 
+            src="https://mapmyvisitors.com/map.png?d=rPw8wpvRGQtiwnoEEHgWID7jtYvcrZpQgcSyv2zEnuA&cl=ffffff&w=1200&h=600"
             alt="Visitor tracking map showing global visitors to JVAO website"
           />
         </a>
