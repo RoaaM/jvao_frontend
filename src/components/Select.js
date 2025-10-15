@@ -1,5 +1,4 @@
 import React from 'react';
-import '../styles/jinabase.css';
 
 export default function Select(props){
     const {labelText, list, width, onSelectChange} = props;

@@ -1,28 +1,27 @@
 import React from "react";
-import '../styles/header.css';
+import { Link } from "react-router-dom";
 import icUser from '../images/icUser.png';
 import icLogin from '../images/icLogin.png';
 import icAboutUs from '../images/icAboutUs.png';
-import { Link } from "react-router-dom"; 
 
 export default function Header() {
     return (
-        <div className="header-container">
+        <div className="header-content">
             <div className="header-links">
-
                 <Link to="/aboutus" className="header-link">
-                    <img src={icAboutUs} alt="about Icon" className="header-icon" />
-                    <p>About Us</p>
+                    <img src={icAboutUs} alt="About Us" className="header-icon" />
+                    <span>About Us</span>
                 </Link>
 
                 <Link to="/login" className="header-link">
-                    <img src={icLogin} alt="login Icon" className="header-icon" />
-                    <p>Login</p>
+                    <img src={icLogin} alt="Login" className="header-icon" />
+                    <span>Login</span>
                 </Link>
-
             </div>
 
-            <img src={icUser} alt="user Icon" className="user-icon" />
+            <div className="user-section">
+                <img src={icUser} alt="User Profile" className="user-icon" />
+            </div>
         </div>
     );
 }

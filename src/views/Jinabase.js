@@ -1,7 +1,4 @@
-import React, { useEffect, useState } from "react";
-import Navbar from "../components/Navbar";
-import Header from "../components/Header";
-import '../styles/jinabase.css'; 
+import React, { useEffect, useState } from "react"; 
 import InfoIcon from "../images/info.png";
 import Select from "../components/Select";
 import Button from "../components/Button";
@@ -88,14 +85,8 @@ export default function Jinabase() {
   }, [xColumn, yColumn])
 
   return (
-    <div className="side-by-side">
-      <Navbar />
-      <div className="home-container">
-        <Header />
-        <div className="main-container-plot">
-          <div className="text-container-data">
-            <p className="head-query">Query JINAbase</p>
-          </div>
+    <div className="page-container fade-in">
+      <h1 className="page-title">Query JINAbase</h1>
           <div className="side-by-side-sections">
             <div className="section">
               <p className="texts">Choose abundances for your sample and plotting</p>
@@ -298,10 +289,7 @@ export default function Jinabase() {
                 <Button label="Show data table" />
               </div>
             </div>
-            </div>
-
-            </div>
-          </div>
-        </div>
+    </div>
+    </div>
   );
 }

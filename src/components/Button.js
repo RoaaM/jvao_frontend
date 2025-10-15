@@ -1,5 +1,4 @@
 import React from "react";
-import '../styles/jinabase.css';
 
 function Button({ label, onClick }) {
     return (
